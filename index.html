@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tuana Özer | Bulut Bilişim & Sistem Operatörü</title>
+  <meta name="description" content="Tuana Özer - Bulut Bilişim Operatörlüğü Öğrencisi, Linux Sistem Yönetimi, Ağ Güvenliği, IoT & Yapay Zeka Projeleri Portfolyosu." />
+  <meta name="theme-color" content="#090d16" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Background Glow Elements -->
+  <div class="bg-grid"></div>
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand">
+        <span class="brand-bracket">&lt;</span>Tuana<span class="brand-accent">.cloud</span><span class="brand-bracket">/&gt;</span>
+      </a>
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menüyü Aç/Kapat">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links" id="nav-links">
+        <a href="#hakkimda" class="nav-link">Hakkımda</a>
+        <a href="#yetenekler" class="nav-link">Yetenekler</a>
+        <a href="#projeler" class="nav-link">Projeler</a>
+        <a href="#egitim" class="nav-link">Eğitim & Deneyim</a>
+        <a href="#iletisim" class="nav-btn">İletişime Geç</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-badge">
+            <span class="pulse-dot"></span>
+            <span>Bilgi İşlem & Bulut Altyapı Staj / Proje İşbirliklerine Açık</span>
+          </div>
+          <h1 class="hero-title">
+            Merhaba, ben <br/>
+            <span class="gradient-text">Tuana Özer</span>
+          </h1>
+          <p class="hero-subtitle">
+            Bulut Bilişim Operatörlüğü Öğrencisi &bull; Linux Sistem Yönetimi, Ağ Altyapıları, IoT ve Güvenlik Odaklı Geliştirici
+          </p>
+          <p class="hero-desc">
+            Sanallaştırma teknolojileri, Linux sunucu yönetimi, IoT mikrodenetleyiciler ve veri tabanı mimarileri üzerine ölçeklenebilir çözümler geliştiriyor; bulut, uç bilişim (Edge) ve yapay zeka ekosistemlerini bir araya getiriyorum.
+          </p>
+          <div class="hero-actions">
+            <a href="#projeler" class="btn btn-primary">
+              <span>Projelerimi İncele</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#yetenekler" class="btn btn-secondary">Teknik Yetkinlikler</a>
+          </div>
+        </div>
+
+        <!-- Interactive Terminal Card -->
+        <div class="terminal-window">
+          <div class="terminal-header">
+            <div class="terminal-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="terminal-title">tuana@ubuntu-server:~</span>
+          </div>
+          <div class="terminal-body" id="terminal-body">
+            <div class="term-line"><span class="prompt">$</span> whoami</div>
+            <div class="term-output">tuana-ozer — Cloud Computing Operator @ TBMYO</div>
+            <div class="term-line"><span class="prompt">$</span> cat skills.json</div>
+            <div class="term-output json-out">
+{
+  "cloud_os": ["Ubuntu Server", "Kali Linux", "Docker", "VirtualBox"],
+  "languages": ["Python", "C", "C++", "SQL"],
+  "iot_edge": ["ESP32", "Arduino IDE", "Wokwi", "TinyML"],
+  "network_sec": ["TCP/IP", "Ağ Temelleri", "Zararlı Yazılım Analizi"]
+}
+            </div>
+            <div class="term-line"><span class="prompt">$</span> ./status.sh <span class="cursor-blink">_</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="hakkimda" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">01 // PROFİL</span>
+          <h2 class="section-title">Hakkımda</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-card main-about">
+            <p>
+              Teknik Bilimler Meslek Yüksekokulu <strong>Bulut Bilişim Operatörlüğü</strong> 2. sınıf öğrencisiyim. Akademik eğitimim boyunca bulut servis modelleri (IaaS, PaaS, SaaS), Linux sunucu yönetimi, ağ protokolleri ve veritabanı normalizasyonu konularında güçlü bir pratik altyapı oluşturdum.
+            </p>
+            <p>
+              Teorik bilgileri gerçek dünya senaryolarına dönüştürmeye odaklanıyorum. <strong>Teknofest</strong> için bilgisayarlı görü ve yapay zeka destekli tarımsal savunma sistemi tasarladım; IoT, Edge ve Bulut mimarilerinin entegrasyonu üzerine teknik sunumlar ve prototipler geliştirdim. Ayrıca üniversite bünyesindeki konferans ve teknik organizasyonların altyapı kurulum süreçlerinde aktif görev alıyorum.
+            </p>
+          </div>
+          <div class="stats-grid">
+            <div class="stat-box">
+              <span class="stat-number">IaaS / PaaS</span>
+              <span class="stat-label">Bulut & Sanallaştırma Mimari Odaklı</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-number">Linux & IoT</span>
+              <span class="stat-label">Ubuntu Server, Kali & ESP32 Geliştirme</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-number">Teknofest</span>
+              <span class="stat-label">AI & Görüntü İşleme Proje Deneyimi</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-number">Cisco / Ağ</span>
+              <span class="stat-label">Ağ Temelleri & Siber Güvenlik Analizi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="yetenekler" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">02 // TEKNOLOJİ YIĞINI</span>
+          <h2 class="section-title">Teknik Yetenekler & Araçlar</h2>
+          <p class="section-subtitle">Altyapı yönetiminden gömülü sistemlere ve yazılım geliştirmeye kadar aktif kullandığım teknolojiler.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Category 1 -->
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+            </div>
+            <h3>Bulut Bilişim & Sanallaştırma</h3>
+            <p>Bulut servis modelleri mimarisi, konteyner teknolojileri ve sanal sunucu orkestrasyonu.</p>
+            <div class="tag-list">
+              <span class="tech-tag">IaaS / PaaS / SaaS</span>
+              <span class="tech-tag">Docker</span>
+              <span class="tech-tag">VirtualBox</span>
+              <span class="tech-tag">Cloudflare Pages</span>
+              <span class="tech-tag">Edge Computing</span>
+            </div>
+          </div>
+
+          <!-- Category 2 -->
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3>İşletim Sistemleri & Ağ Güvenliği</h3>
+            <p>Linux sunucu yönetimi, terminal otomasyonu, ağ topolojileri ve zararlı yazılım analizi.</p>
+            <div class="tag-list">
+              <span class="tech-tag">Ubuntu Server</span>
+              <span class="tech-tag">Kali Linux</span>
+              <span class="tech-tag">Bilgisayar Ağları</span>
+              <span class="tech-tag">Malware Analizi</span>
+              <span class="tech-tag">Windows Sistemleri</span>
+            </div>
+          </div>
+
+          <!-- Category 3 -->
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Programlama & Veritabanı</h3>
+            <p>Algoritma tasarımı, sistem programlama ve ilişkisel veritabanı modelleme.</p>
+            <div class="tag-list">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">C / C++</span>
+              <span class="tech-tag">SQLite</span>
+              <span class="tech-tag">DB Normalizasyon</span>
+              <span class="tech-tag">Git & GitHub</span>
+            </div>
+          </div>
+
+          <!-- Category 4 -->
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
+            </div>
+            <h3>IoT, Gömülü Sistemler & Tasarım</h3>
+            <p>Mikrodenetleyici tabanlı sensör ağları, simülasyon ortamları ve sistem diyagramları.</p>
+            <div class="tag-list">
+              <span class="tech-tag">ESP32</span>
+              <span class="tech-tag">Arduino IDE</span>
+              <span class="tech-tag">Wokwi Simülatör</span>
+              <span class="tech-tag">DB Browser</span>
+              <span class="tech-tag">draw.io & Notion</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projeler" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">03 // ÇALIŞMALAR</span>
+          <h2 class="section-title">Öne Çıkan Projeler</h2>
+          <p class="section-subtitle">Akademik çalışmalar, yarışma başvuruları ve laboratuvar uygulamalarından seçkiler.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-category">Yapay Zeka & Bilgisayarlı Görü</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="project-title">Teknofest: AI Tabanlı Tarımsal Savunma Sistemi</h3>
+            <p class="project-desc">
+              Mısır tarlalarına zarar veren kargaları tespit etmek ve zarar vermeden uzaklaştırmak amacıyla tasarlanan bilgisayarlı görü (Computer Vision) ve yapay zeka destekli otonom koruma projesi.
+            </p>
+            <div class="project-tags">
+              <span>Python</span>
+              <span>Computer Vision</span>
+              <span>Edge AI</span>
+              <span>Teknofest</span>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-category">IoT & Bulut Mimarisi</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="project-title">IoT, Edge, Bulut ve Yapay Zeka Entegrasyon Mimarisi</h3>
+            <p class="project-desc">
+              DHT22, HC-SR04, PIR ve optik sensörlerden toplanan verilerin uç cihazlarda (TinyML) işlenmesi ve bulut altyapısı ile gerçek zamanlı karar mekanizmalarına dönüştürülmesi üzerine kapsamlı sistem analizi ve prototipleme.
+            </p>
+            <div class="project-tags">
+              <span>ESP32</span>
+              <span>TinyML</span>
+              <span>Cloud Computing</span>
+              <span>Akıllı Şehirler</span>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-category">Sistem Programlama</span>
+              <span class="project-year">2025</span>
+            </div>
+            <h3 class="project-title">12 Öğrenci Kulübü İçin Otomatik Etkinlik Planlama Sistemi</h3>
+            <p class="project-desc">
+              Bilgisayar Programlama dersi kapsamında C++ dili kullanılarak geliştirilen, çakışmaları önleyen ve 12 farklı öğrenci kulübüne haftalık aktivite zaman dilimlerini optimize ederek atayan zamanlama algoritması.
+            </p>
+            <div class="project-tags">
+              <span>C++</span>
+              <span>Algoritma Tasarımı</span>
+              <span>Veri Yapıları</span>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-category">Veritabanı & Altyapı</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="project-title">İlişkisel Veritabanı Normalizasyonu & Linux Sunucu Lab</h3>
+            <p class="project-desc">
+              SQLite ve DB Browser kullanılarak 3NF kurallarına uygun veritabanı şemalarının tasarlanması; VirtualBox üzerinde Ubuntu Server ve Kali Linux sanal ağ laboratuvarlarının kurulumu.
+            </p>
+            <div class="project-tags">
+              <span>SQLite</span>
+              <span>Ubuntu Server</span>
+              <span>Kali Linux</span>
+              <span>draw.io</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Experience Section -->
+    <section id="egitim" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">04 // YOLCULUK</span>
+          <h2 class="section-title">Eğitim, Deneyim & Sertifikalar</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2025 – Devam Ediyor</span>
+              <h3>Bulut Bilişim Operatörlüğü (Ön Lisans - 2. Sınıf)</h3>
+              <h4>Teknik Bilimler Meslek Yüksekokulu</h4>
+              <p>Sanallaştırma teknolojileri, bulut altyapı yönetimi (IaaS, PaaS, SaaS), Linux sistem yönetimi, bilgisayar ağları, programlama temelleri ve veritabanı sistemleri üzerine yoğunlaşan teknik eğitim.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2026</span>
+              <h3>Teknik & Konferans Altyapı Destek Asistanı (İŞKUR Gençlik Programı)</h3>
+              <h4>Üniversite Kampüsü</h4>
+              <p>Akademik konferanslar, seminerler ve sunum organizasyonlarında ses, görüntü ve teknik altyapı sistemlerinin kurulumu ve operasyonel desteği.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">Sertifikasyon & Yetkinlikler</span>
+              <h3>Ağ Temelleri & Bilgisayar Ağlarına Giriş</h3>
+              <h4>Teknik Eğitim & Laboratuvar Çalışmaları</h4>
+              <p>OSI ve TCP/IP katmanları, IP adresleme, yönlendirme protokolleri, ağ güvenliği ve zararlı yazılım analizi temelleri.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="iletisim" class="section">
+      <div class="container">
+        <div class="contact-box">
+          <div class="contact-info">
+            <span class="section-tag">05 // BAĞLANTI</span>
+            <h2>Birlikte Çalışalım</h2>
+            <p>
+              Bilgi İşlem Dairesi staj fırsatları, bulut altyapı projeleri, IoT geliştirmeleri veya teknik işbirlikleri için benimle iletişime geçebilirsiniz.
+            </p>
+            <div class="contact-links">
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>GitHub Profilim</span>
+              </a>
+              <button type="button" id="copy-email-btn" class="social-pill" data-email="tuana.ozer@example.com">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span id="email-btn-text">E-posta Adresini Kopyala</span>
+              </button>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="name">Adınız / Kurum</label>
+              <input type="text" id="name" name="name" placeholder="Örn: Ahmet Yılmaz" required />
+            </div>
+            <div class="form-group">
+              <label for="email">E-posta Adresiniz</label>
+              <input type="email" id="email" name="email" placeholder="ornek@kurum.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Mesajınız</label>
+              <textarea id="message" name="message" rows="4" placeholder="Staj, proje veya işbirliği hakkında mesajınız..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Mesaj Gönder</button>
+            <p class="form-note" id="form-feedback"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Tuana Özer. Tüm hakları saklıdır.</p>
+      <p class="footer-tech">Cloudflare Pages üzerinde barındırılmak üzere optimize edilmiştir.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
